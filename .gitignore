@@ -1,0 +1,10 @@
+# Архивы, пароль и расшифрованное содержимое не публикуются
+*.7z
+passphrase.txt
+manifest.txt
+*_SECRET*
+*.bundle
+*.zip
+*.key
+# Корневой сертификат FreeTSA verify.sh скачивает сам
+*.pem
